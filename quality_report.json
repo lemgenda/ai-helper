@@ -1,26 +1,28 @@
 {
-  "total_records_evaluated": 2432,
+  "total_records_evaluated": 3263,
   "categories": {
-    "troubleshooting_diagnostic": 57,
-    "general_knowledge": 861,
-    "model_pipeline": 1038,
-    "terminology_concept": 42,
-    "api_procedure": 105,
-    "gui_procedure": 222,
-    "cli_command": 107
+    "boundary_and_negative": 338,
+    "gui_procedure": 401,
+    "model_pipeline": 1201,
+    "troubleshooting_diagnostic": 66,
+    "general_knowledge": 941,
+    "terminology_concept": 48,
+    "api_procedure": 139,
+    "cli_command": 129
   },
   "authority_tiers": {
-    "tier_4_educational": 948,
-    "tier_1_manifest": 109,
-    "tier_3_whitepaper": 1015,
-    "tier_2_operational_manual": 360
+    "tier_1_manifest": 409,
+    "tier_2_operational_manual": 567,
+    "tier_4_educational": 1099,
+    "tier_3_whitepaper": 1188
   },
   "curation_stats": {
-    "input_count": 3378,
+    "input_count": 4066,
+    "token_budget_rejected": 0,
     "quality_rejected": 0,
-    "dedup_rejected": 774,
-    "decontam_rejected": 172,
-    "output_count": 2432
+    "dedup_rejected": 211,
+    "decontam_rejected": 592,
+    "output_count": 3263
   },
   "critical_errors": 0,
   "status": "PASSED_QUALITY_GATE"

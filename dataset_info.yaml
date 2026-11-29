@@ -1,6 +1,6 @@
 ---
 name: LemGendizedAIHelperLemGend
-count: 2432
+count: 3263
 task: ai_helper
 category: Technical Documentation & AI Assistant Training
 canonical_format: jsonl
@@ -16,7 +16,7 @@ original_sources:
   - Canonical Glossary and AI Helper Troubleshooting Knowledge Base
   - Curated AI LemGend instruction and validation examples
 source: LemGendizedAIHelperLemGend-manifold
-last_processed: '2026-11-18T11:46:23.718406+00:00'
-train_samples: 1658
-val_samples: 387
-test_samples: 387
+last_processed: '2026-11-26T21:04:43.585857+00:00'
+train_samples: 2115
+val_samples: 574
+test_samples: 574

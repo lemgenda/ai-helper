@@ -1,13 +1,13 @@
 {
   "dataset_name": "LemGendizedAIHelperLemGend",
-  "timestamp": "2026-11-18T11:46:24.054997+00:00",
+  "timestamp": "2026-11-26T21:04:43.746011+00:00",
   "seed": 42,
-  "manifest_sha256": "175e2ee61c93439cce83c565b601ea1459bb0c85508aa4717fa873d975e49f11",
+  "manifest_sha256": "bb59cb7cbd53e423da2940901407d51d9562f37565fe40111c0c65027482e5ff",
   "splits": {
-    "train": 1658,
-    "val": 387,
-    "test": 387
+    "train": 2115,
+    "val": 574,
+    "test": 574
   },
-  "total_records": 2432,
+  "total_records": 3263,
   "status": "APPROVED_PRODUCTION_BUILD"
 }

@@ -2,12 +2,11 @@
   "title": "LemGendized AI Helper Assistant",
   "id": "lemtreursi/lemgendizedaihelperlemgend",
   "subtitle": "AI Assistant for Dataset Engineering, Training, and Safe Troubleshooting",
-  "description": "## Dataset Overview\n\n- **Category:** Technical Documentation & AI Assistant Training\n- **Total Samples:** 1,140\n- **Architecture Base:** Transformer-Based Causal Language Model (Fine-Tuned\n  Instruction Head)\n- **Primary Task:** Answer architectural, operational, and development inquiries\n  across the LemGendary ecosystem.\n\n## Composition & Lineage\n\nThis manifold is a high-fidelity merge of the following original sources:\n\n| Source Dataset | Train | Val | Total Contribution |\n| :--- | :--- | :--- | :--- |\n| **LemGendary AI Documentation Hub** | 804 | 168 | 1,140 samples |\n| **General AI Training Knowledge Ref...** | 804 | 168 | 1,140 samples |\n| **Ecosystem Architecture and Curren...** | 804 | 168 | 1,140 samples |\n| **Master Operations Manuals** | 804 | 168 | 1,140 samples |\n| **Dataset Compiler and Environment...** | 804 | 168 | 1,140 samples |\n| **Training Suite and Training Patho...** | 804 | 168 | 1,140 samples |\n| **Model-Family Architecture Whitepa...** | 804 | 168 | 1,140 samples |\n| **Canonical Glossary and AI Helper...** | 804 | 168 | 1,140 samples |\n| **Curated AI LemGend instruction an...** | 804 | 168 | 1,140 samples |\n\n## Model Training Profiles\n\nNo models are explicitly bound to this dataset in models_metadata.yaml.",
+  "description": "# LemGendizedAIHelperLemGend\n\n> ChatML instruction-tuning corpus for the LemGendary AI Studio Copilot.\n\n## Dataset Overview\n\n- **Category:** Technical Documentation & AI Assistant Training\n- **Total Samples:** 3,263\n- **Format:** `jsonl` (3-turn ChatML)\n- **Seed / SHA-256:** `42` / `bb59cb7cbd53e423`\n\n## Category Breakdown\n\n| Category | Records |\n| :--- | ---: |\n| `api_procedure` | 139 |\n| `boundary_and_negative` | 338 |\n| `cli_command` | 129 |\n| `general_knowledge` | 941 |\n| `gui_procedure` | 401 |\n| `model_pipeline` | 1,201 |\n| `terminology_concept` | 48 |\n| `troubleshooting_diagnostic` | 66 |\n\n## Physical Data Manifest\n\n| Split | Path | Samples |\n| :--- | :--- | ---: |\n| Train | `data/ai_helper_train.jsonl` | 2,115 |\n| Validation | `data/ai_helper_val.jsonl` | 574 |\n| Test | `data/ai_helper_test.jsonl` | 574 |\n\n## Provenance Sources\n\n- LemGendary AI Documentation Hub\n- General AI Training Knowledge Reference\n- Ecosystem Architecture and Current State Manifest\n- Unified Data & Model Registries (unified_data.yaml, unified_models_v2.yaml)\n- Master Operations Manuals (GUI, CLI, API)\n- Dataset Compiler and Environment Manager Whitepapers\n- Training Suite and Training Pathology Documentation\n- Model-Family Architecture Whitepapers\n- Canonical Glossary and AI Helper Troubleshooting Knowledge Base\n- Curated AI LemGend instruction and validation examples\n\n**Kaggle Reference:** `https://www.kaggle.com/datasets/lemtreursi/lemgendizedaihelperlemgend`\n",
   "keywords": [
     "computer-science",
     "deep-learning",
     "artificial-intelligence",
-    "software",
     "text"
   ],
   "licenses": [
@@ -18,80 +17,73 @@
   "isPrivate": false,
   "expectedUpdateFrequency": "monthly",
   "author": "Lem Treursic",
-  "authors": [
-    {
-      "name": "Lem Treursic",
-      "bio": "Creator of LemGendary AI and the AI LemGend assistant",
-      "role": "Author"
-    }
-  ],
   "resources": [
     {
-      "path": "data/ai_helper_test.jsonl",
-      "description": "Evaluation validation prompt-completion instructions benchmark split (168 evaluation pairs)."
-    },
-    {
       "path": "data/ai_helper_train.jsonl",
-      "description": "Fine-tuning prompt-completion instructions training corpus (804 instruction pairs)."
+      "description": "Train split (2,115 pairs)."
     },
     {
       "path": "data/ai_helper_val.jsonl",
-      "description": "Evaluation validation prompt-completion instructions benchmark split (168 evaluation pairs)."
+      "description": "Validation split (574 pairs)."
+    },
+    {
+      "path": "data/ai_helper_test.jsonl",
+      "description": "Held-out test split (574 pairs)."
     },
     {
       "path": "ai_helper_lemgend_colab_training.ipynb",
-      "description": "Standalone Google Colab GPU training notebook configured for accelerated cloud execution."
+      "description": "Cloud training notebook (ai_helper_lemgend_colab_training.ipynb)."
     },
     {
       "path": "ai_helper_lemgend_kaggle_training.ipynb",
-      "description": "Standalone Kaggle GPU training notebook configured for accelerated cloud execution."
+      "description": "Cloud training notebook (ai_helper_lemgend_kaggle_training.ipynb)."
     },
     {
-      "path": "AIHelperLemGend.jpg",
-      "description": "Canonical 564x284 architecture banner and visual sample preview."
-    },
-    {
-      "path": "build_manifest.json",
-      "description": "build_manifest.json data asset."
-    },
-    {
-      "path": "category.txt",
-      "description": "Top-level domain taxonomy classification descriptor ('Technical Documentation & AI Assistant Training')."
-    },
-    {
-      "path": "classes.txt",
-      "description": "Exhaustive newline-delimited class dictionary (1 target classes)."
+      "path": "AIHelperLemGend.webp",
+      "description": "Dataset cover banner."
     },
     {
       "path": "dataset_info.yaml",
-      "description": "Machine-readable YAML manifest detailing sample counts (1,140 samples), verified source lineage, and container topology."
+      "description": "Generated dataset_info.yaml artifact (3,263)."
     },
     {
       "path": "index.json",
-      "description": "Master sample inventory mapping 1,140 samples with split partitions and source provenance."
+      "description": "Generated index.json artifact (3,263)."
+    },
+    {
+      "path": "build_manifest.json",
+      "description": "Generated build_manifest.json artifact (3,263)."
     },
     {
       "path": "quality_report.json",
-      "description": "quality_report.json data asset."
-    },
-    {
-      "path": "README.md",
-      "description": "Authoritative manifold documentation, lineage matrix, and SOTA metric targets."
-    },
-    {
-      "path": "rejected_records.jsonl",
-      "description": "Evaluation validation prompt-completion instructions benchmark split (0 evaluation pairs)."
+      "description": "Generated quality_report.json artifact (3,263)."
     },
     {
       "path": "source_manifest.json",
-      "description": "source_manifest.json data asset."
+      "description": "Generated source_manifest.json artifact (3,263)."
+    },
+    {
+      "path": "rejected_records.jsonl",
+      "description": "Generated rejected_records.jsonl artifact (3,263)."
+    },
+    {
+      "path": "README.md",
+      "description": "Generated README.md artifact (3,263)."
+    },
+    {
+      "path": "category.txt",
+      "description": "Generated category.txt artifact (3,263)."
+    },
+    {
+      "path": "classes.txt",
+      "description": "Generated classes.txt artifact (3,263)."
     }
   ],
-  "headerImage": "AIHelperLemGend.jpg",
   "provenanceSources": [
     "LemGendary AI Documentation Hub",
     "General AI Training Knowledge Reference",
     "Ecosystem Architecture and Current State Manifest",
+    "Unified Data & Model Registries (unified_data.yaml, unified_models_v2.yaml)",
     "Master Operations Manuals (GUI, CLI, API)",
     "Dataset Compiler and Environment Manager Whitepapers",
     "Training Suite and Training Pathology Documentation",
@@ -99,15 +91,8 @@
     "Canonical Glossary and AI Helper Troubleshooting Knowledge Base",
     "Curated AI LemGend instruction and validation examples"
   ],
-  "collectionMethodology": "Curated supervised instruction examples derived from reviewed documentation and general AI/ML engineering principles. Each example is designed around a user task, diagnostic decision, terminology distinction, or documentation authority rule. Records use one JSON object per line with messages in system/user/assistant order. Keep source provenance in a companion audit manifest if the active compiler schema does not permit additional fields. Validate factual support, JSONL schema, duplicate and semantic leakage, source-version compatibility, and held-out task performance before training.\n",
   "citations": [
-    "https://github.com/lemtreursi/model-training"
+    "https://lemgenda.github.io/ai-training-whitepapers"
   ],
-  "coverage": {
-    "temporal": {
-      "start": "2024-01-01",
-      "end": "2026-10-10"
-    },
-    "geospatial": "Global Digital Documentation and AI Engineering"
-  }
+  "headerImage": "AIHelperLemGend.webp"
 }

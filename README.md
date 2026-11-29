@@ -1,70 +1,46 @@
 # LemGendizedAIHelperLemGend
 
-> Fine-tuning prompt-completion instructions and technical documentation for the
-> LemGendary AI Assistant.
+> ChatML instruction-tuning corpus for the LemGendary AI Studio Copilot.
 
 ## Dataset Overview
 
 - **Category:** Technical Documentation & AI Assistant Training
-- **Total Samples:** 1,140
-- **Architecture Base:** Transformer-Based Causal Language Model (Fine-Tuned
-  Instruction Head)
-- **Primary Task:** Answer architectural, operational, and development inquiries
-  across the LemGendary ecosystem.
+- **Total Samples:** 3,263
+- **Format:** `jsonl` (3-turn ChatML)
+- **Seed / SHA-256:** `42` / `bb59cb7cbd53e423`
 
-## Composition & Lineage
+## Category Breakdown
 
-This manifold is a high-fidelity merge of the following original sources:
-
-| Source Dataset | Train | Val | Total Contribution |
-| :--- | :--- | :--- | :--- |
-| **LemGendary AI Documentation Hub** | 804 | 168 | 1,140 samples |
-| **General AI Training Knowledge Ref...** | 804 | 168 | 1,140 samples |
-| **Ecosystem Architecture and Curren...** | 804 | 168 | 1,140 samples |
-| **Master Operations Manuals** | 804 | 168 | 1,140 samples |
-| **Dataset Compiler and Environment...** | 804 | 168 | 1,140 samples |
-| **Training Suite and Training Patho...** | 804 | 168 | 1,140 samples |
-| **Model-Family Architecture Whitepa...** | 804 | 168 | 1,140 samples |
-| **Canonical Glossary and AI Helper...** | 804 | 168 | 1,140 samples |
-| **Curated AI LemGend instruction an...** | 804 | 168 | 1,140 samples |
-
-## Model Training Profiles
-
-No models are explicitly bound to this dataset in models_metadata.yaml.
-
-## Repository Structure
-
-Standardized directory logic for seamless integration into the **LemGendary
-Training Suite**.
-
-- **`data/`**: Dataset component.
-- **`ai_helper_lemgend_colab_training.ipynb`**: Auto-generated Google Colab
-  notebook for cloud training.
-- **`ai_helper_lemgend_kaggle_training.ipynb`**: Auto-generated Kaggle notebook
-  for cloud training.
-- **`AIHelperLemGend.jpg`**: Dataset component.
-- **`build_manifest.json`**: Dataset component.
-- **`category.txt`**: Top-level categorization tag.
-- **`classes.txt`**: Class labels mapping.
-- **`dataset-metadata.json`**: Kaggle Frictionless metadata manifest, licensing,
-  and schema column definitions.
-- **`dataset_info.yaml`**: Manifest metadata for automated PyTorch loaders.
-- **`index.json`**: Compiled metadata index mapping all dataset samples.
-- **`quality_report.json`**: Dataset component.
-- **`README.md`**: This documentation file.
-- **`rejected_records.jsonl`**: Dataset component.
-- **`source_manifest.json`**: Dataset component.
+| Category | Records |
+| :--- | ---: |
+| `api_procedure` | 139 |
+| `boundary_and_negative` | 338 |
+| `cli_command` | 129 |
+| `general_knowledge` | 941 |
+| `gui_procedure` | 401 |
+| `model_pipeline` | 1,201 |
+| `terminology_concept` | 48 |
+| `troubleshooting_diagnostic` | 66 |
 
 ## Physical Data Manifest
 
-| Folder | Train | Val |
-| :--- | :--- | :--- |
-| **data/ai_helper_train.jsonl** | 7,236 | - |
-| **data/ai_helper_val.jsonl** | - | 1,512 |
+| Split | Path | Samples |
+| :--- | :--- | ---: |
+| Train | `data/ai_helper_train.jsonl` | 2,115 |
+| Validation | `data/ai_helper_val.jsonl` | 574 |
+| Test | `data/ai_helper_test.jsonl` | 574 |
 
----
+## Provenance Sources
 
-**Kaggle Native Source**: [Access Dataset][kaggle-source]
+- LemGendary AI Documentation Hub
+- General AI Training Knowledge Reference
+- Ecosystem Architecture and Current State Manifest
+- Unified Data & Model Registries (unified_data.yaml, unified_models_v2.yaml)
+- Master Operations Manuals (GUI, CLI, API)
+- Dataset Compiler and Environment Manager Whitepapers
+- Training Suite and Training Pathology Documentation
+- Model-Family Architecture Whitepapers
+- Canonical Glossary and AI Helper Troubleshooting Knowledge Base
+- Curated AI LemGend instruction and validation examples
 
-[kaggle-source]:
-  https://www.kaggle.com/datasets/lemtreursi/lemgendizedaihelperlemgend
+**Kaggle Reference:** `https://www.kaggle.com/datasets/lemtreursi/lemgendizedaihelperlemgend`
